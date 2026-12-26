@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+out/
+dist/
+release/
+*.dmg
+*.zip
+*.blockmap
+
+# Managed sidecar binaries & runtime data
+/bin/
+/resources/bin/
+/resolvers/
+*.db
+*.db-shm
+*.db-wal
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+
+# Env & secrets
+.env
+.env.local
+cookies.txt

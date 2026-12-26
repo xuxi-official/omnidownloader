@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "OmniDownloader Companion",
+  "version": "0.1.0",
+  "description": "Send links and active media pages to OmniDownloader on macOS using a Pairing Token.",
+  "permissions": ["contextMenus", "storage", "activeTab"],
+  "host_permissions": ["http://127.0.0.1:16808/*"],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
